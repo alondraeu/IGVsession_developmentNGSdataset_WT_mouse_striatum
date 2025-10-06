@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Session genome="mm39" locus="chr4:0-156860686" version="8">
+    <Resources>
+        <Resource path="https://www.dropbox.com/scl/fi/c35masys36xzqil3ya3gb/H3K27ac_WT_striatum_P42_merged.bw?rlkey=6m82uqkoree41u5x1164gsu9c&amp;st=f5lhpkhk&amp;dl=1" type="bw"/>
+    </Resources>
+    <Panel height="274" name="DataPanel" width="1119">
+        <Track attributeKey="H3K27ac_WT_striatum_P42_merged.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" fontSize="10" id="https://www.dropbox.com/scl/fi/c35masys36xzqil3ya3gb/H3K27ac_WT_striatum_P42_merged.bw?rlkey=6m82uqkoree41u5x1164gsu9c&amp;st=f5lhpkhk&amp;dl=1" name="H3K27ac_WT_striatum_P42_merged.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="26.89474" minimum="0.0" type="LINEAR"/>
+        </Track>
+    </Panel>
+    <Panel height="271" name="FeaturePanel" width="1119">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="+" shouldShowTranslation="false" visible="true"/>
+        <Track attributeKey="Refseq Curated" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;431.0;255,255,255;0,0,178" fontSize="10" groupByStrand="false" id="https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/ncbiRefSeqCurated.txt.gz" name="Refseq Curated" visible="true"/>
+    </Panel>
+    <PanelLayout dividerFractions="0.5"/>
+    <HiddenAttributes>
+        <Attribute name="DATA FILE"/>
+        <Attribute name="DATA TYPE"/>
+        <Attribute name="NAME"/>
+    </HiddenAttributes>
+</Session>
